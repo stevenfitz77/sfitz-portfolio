@@ -1,0 +1,91 @@
+:root {
+  --paper: #faf9f5;
+  --ink: #252722;
+  --text: #51524c;
+  --line: #dcdcd3;
+  --accent: #ad4b24;
+  --sage: #e1e7da;
+}
+.dark {
+  --paper: #20221f;
+  --ink: #faf9f5;
+  --text: #d1d3ca;
+  --line: #494b44;
+  --accent: #f3996a;
+  --sage: #424939;
+}
+.dark .contact img, .dark .brand img { filter: invert(1) }
+* { box-sizing: border-box }
+body {
+  width: min(86%, 1100px);
+  margin: auto;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.1rem/1.6 Arial, sans-serif;
+}
+a { color: inherit; text-decoration: none }
+a:hover, button:hover, em { color: var(--accent) }
+img { display: block; width: 100% }
+svg { width: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; stroke-linecap: round }
+button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: inherit;
+  cursor: pointer;
+}
+header, nav, .brand, .contact, figcaption, footer, .email {
+  display: flex;
+  align-items: center;
+}
+header, footer { justify-content: space-between; padding: 28px 0; font-size: 1rem }
+header { border-bottom: 1px solid var(--line) }
+.brand { gap: 10px; font: bold 1.48rem Georgia, serif; letter-spacing: -.04em }
+.brand img { width: 42px }
+nav { gap: 36px }
+#theme { border: none }
+.hero, article { display: grid; grid-template-columns: 1fr 46%; align-items: center; gap: 7% }
+.hero { padding: clamp(60px, 6vw, 86px) 0 }
+h1, h2, h3 { font: normal 2rem/1.1 Georgia, serif; letter-spacing: -.04em; margin: 0 }
+h1 { font-size: clamp(3rem, 5.35vw, 4.35rem) }
+p { color: var(--text); margin: 16px 0 }
+.contact { margin-top: 30px; gap: 22px }
+.contact img { width: 23px; opacity: .83 }
+.contact img:hover, .gallery img:hover { opacity: .7 }
+.email { gap: 10px; background: var(--ink); color: var(--paper); border-radius: 30px; font-size: 1rem; padding: 11px 21px; margin-right: 6px }
+.email:hover { background: var(--accent); color: var(--paper) }
+figure { margin: 0 }
+figure img, .gallery img { aspect-ratio: 4/3; object-fit: cover; border-radius: 14px }
+figcaption { margin-top: 14px; gap: 10px; color: var(--text); font: italic 1.1rem Georgia, serif }
+figcaption span { margin-right: auto }
+figcaption svg { width: 18px }
+section { padding-bottom: 80px }
+h2 { display: flex; align-items: center; gap: 26px; margin-bottom: 32px; font-size: 2.65rem }
+h2::after { content: ""; background: var(--line); height: 1px; flex: 1 }
+article { grid-template-columns: 46% 1fr; gap: 5% }
+.preview { background: var(--sage); border-radius: 14px; padding: 2% 2%; overflow: hidden }
+.preview img { border-radius: 7px; box-shadow: 0 6px 20px #14181630 }
+article a:not(.preview) { text-decoration: underline; text-underline-offset: 5px; margin-right: 22px; font-size: 1rem }
+.stack { font-size: .94rem; color: var(--accent) }
+.gallery { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px }
+footer { border-top: 1px solid var(--line); color: var(--text) }
+@media (max-width: 850px) {
+  body { width: 90%; font-size: 1rem }
+  nav { gap: 16px }
+  .hero, article { grid-template-columns: 1fr; gap: 32px }
+  .hero { padding: 48px 0 }
+  section { padding-bottom: 48px }
+  h1 { font-size: clamp(2.45rem, 10.9vw, 4rem) }
+  h2 { font-size: 2.2rem; margin-bottom: 22px }
+  .gallery { grid-template-columns: 1fr 1fr; gap: 10px }
+}
+@media (max-width: 640px) {
+  header, footer { flex-direction: column; gap: 12px; padding: 16px 0 }
+  nav { width: 100%; justify-content: space-between; gap: 4px }
+  .contact { gap: 17px }
+  .email { padding: 10px 15px }
+}

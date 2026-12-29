@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Steven Fitzgerald | Software &amp; Photography</title>
+  <meta name="description" content="Steven Fitzgerald’s software projects and photography work.">
+  <link rel="icon" href="robin.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="about">
+  <header>
+    <a class="brand" href="#about">Steven Fitzgerald</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#photography">Photography</a>
+      <button id="theme" aria-label="Dark mode" aria-pressed="false">
+        <svg viewBox="0 0 24 24"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+      </button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="intro">
+        <h1>Hello, I’m <em>Steven.</em></h1>
+        <p>I make software and sometimes I take pictures.</p>
+        <p>I graduated from Syracuse University in 2025 with a B.S. in Computer Science. I currently work in data operations for Major League Baseball, where I verify and enter live play by play info.</p>
+        <p>I also work in Home Theater Installation for Best Buy's Geek Squad, where I set up and troubleshoot clients' audio and visual equipment.</p>
+        <p>Outside of work, I play the saxophone and enjoy photography, particularly capturing wildlife.</p>
+        <div class="contact">
+          <a class="email" href="mailto:stevenfitzg@gmail.com">
+            <svg viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+            Email me
+          </a>
+          <a href="https://github.com/stevenfitz77" target="_blank"><img src="github.svg" alt="GitHub"></a>
+          <a href="https://www.linkedin.com/in/stevenafitzgerald/" target="_blank"><img src="linkedin.svg" alt="LinkedIn"></a>
+          <a href="https://www.instagram.com/sfitzphotos/" target="_blank"><img src="instagram.svg" alt="Instagram"></a>
+        </div>
+      </div>
+      <figure>
+        <a id="featured" href="https://www.instagram.com/p/DO9Su7wDyIV/" target="_blank"><img src="photos/1281.webp" alt="American robin"></a>
+        <figcaption>
+          <span aria-live="polite">American robin</span>
+          <button id="prev" aria-label="Previous photograph"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+          <button id="next" aria-label="Next photograph"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+        </figcaption>
+      </figure>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <article>
+        <a class="preview" href="https://supermegadb.com/" target="_blank"><img src="/photos/smdb_homepage.webp" alt="Super Mega Database Player Statistics Page"></a>
+        <div>
+          <h3>Super Mega Database</h3>
+          <p>I built a searchable database of every team and player in Super Mega Baseball 4. Sort by any stat to compare players and plan your lineup.</p>
+          <p class="stack">Next.js · React · PostgreSQL · SQLAlchemy</p>
+          <a href="https://supermegadb.com/" target="_blank">Live site</a>
+          <!-- <a href="https://github.com/stevenfitz77/smb4-player-hub" target="_blank">Source code</a> -->
+        </div>
+      </article>
+    </section>
+    <section id="photography">
+      <h2>Photography</h2>
+      <div class="gallery">
+        <a href="https://www.instagram.com/p/De7e_r0m20t/" target="_blank"><img src="photos/DSCN1459.webp" alt="Arches National Park"></a>
+        <a href="https://www.instagram.com/p/DO9Su7wDyIV/" target="_blank"><img src="photos/1281.webp" alt="American Robin"></a>
+        <a href="https://www.instagram.com/p/DO95RhwjdhO/" target="_blank"><img src="photos/5872.webp" alt="Blue Mosque, Istanbul"></a>
+        <a href="https://www.instagram.com/p/DO-O0I7DZOQ/" target="_blank"><img src="photos/7129.webp" alt="Syracuse University Drumline"></a>
+        <a href="https://www.instagram.com/p/DX5b0imDayN/" target="_blank"><img src="photos/3817.webp" alt="In the Gap"></a>
+        <a href="https://www.instagram.com/p/DhOmrZcDY07/" target="_blank"><img src="photos/sumb_bigflag2.webp" alt="Syracuse University Marching Band"></a>
+        <a href="https://www.instagram.com/p/DO9wm2uDbB5/" target="_blank"><img src="photos/athens_pan_stadium.webp" alt="Panathenaic Stadium - Athens, Greece"></a>
+        <a href="https://www.instagram.com/p/Da-10XwHFZQ/" target="_blank"><img src="photos/greatblueheron.webp" alt="Great Blue Heron"></a>
+        <a href="https://www.instagram.com/p/De6-674m42N/" target="_blank"><img src="photos/DSCN0733.webp" alt="Bryce Canyon National Park"></a>
+      </div>
+    </section>
+  </main>
+  <footer>© Steven Fitzgerald <a href="mailto:stevenfitzg@gmail.com">stevenfitzg@gmail.com</a></footer>
+</body>
+</html>
